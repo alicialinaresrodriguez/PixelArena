@@ -4,9 +4,9 @@
     {
         static void Main(string[] args)
         {
-            /*personajes p1 = new personajes("Conrado lo Demasiado", 3, "patada", "exagerado");
+            personajes p1 = new personajes("Conrado lo Demasiado", 3, "patada", "exagerado");
             personajes p2 = new personajes("Hola", 90, "rayo laser", "normal");
-            personajes p3 = new personajes("Adiós", 30, "espada", "malhumorado");*/
+            personajes p3 = new personajes("Adiós", 30, "espada", "malhumorado");
 
             Guerrero g1 = new Guerrero("pablo", 100, "martillazo", "valiente", "martillo");
             Mago m1 = new Mago("joel", 80, "hechizo", "tranquilo", 50);
@@ -20,7 +20,7 @@
             s1.Atacar();
 
 
-            /*if (p1 is Guerrero)
+            if (p1 is Guerrero)
             {
                 Console.WriteLine("ataque crítico!");
             }
@@ -35,7 +35,7 @@
             else
             {
                 Console.WriteLine("ataque normal");
-            }*/
+            }
         }
     }
 }
